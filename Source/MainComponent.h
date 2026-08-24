@@ -45,6 +45,7 @@ typedef int byte;
 #include "../liveleddisplay/Osc.h"
 #include "../liveleddisplay/RainDrops.h"
 #include "../liveleddisplay/RandomYMNK.h"
+#include "../liveleddisplay/Rectangle.h"
 #include "../liveleddisplay/RectangleGroup.h"
 #include "../liveleddisplay/StarTour.h"
 #include "../liveleddisplay/Sticks.h"
@@ -56,13 +57,12 @@ typedef int byte;
 #include "../liveleddisplay/Explode.h"
 #include "../liveleddisplay/Fire.h"
 #include "../liveleddisplay/Plasma.h"
+#include "../liveleddisplay/Squares.h"
 
 //#include "../liveleddisplay/Sparkles.h"
 //#include "../liveleddisplay/Wash.h"
 
-using namespace juce;
-
-class MainComponent  : public AnimatedAppComponent, Slider::Listener
+class MainComponent  : public juce::AnimatedAppComponent, juce::Slider::Listener
 {
 public:
     MainComponent();
@@ -74,11 +74,11 @@ public:
     void resized() override;
     
 private:
-    virtual void sliderValueChanged (Slider* slider) override;
+    virtual void sliderValueChanged (juce::Slider* slider) override;
 
 private:
-    ToggleButton displayToggle;
-    Slider speed;
+    juce::ToggleButton displayToggle;
+    juce::Slider speed;
     
     int tickFreq = 4;
     bool isOtherDisplay = false;
@@ -100,7 +100,8 @@ private:
     //SquareDrops test = SquareDrops(new RainbowPalette(), SquareDrops::wash);
     //Osc test = Osc(new Palette(COLOR(7,0,0), COLOR(0,7,0), COLOR(0,0,7)));
     //Osc test = Osc(new Palette(COLOR(7,0,0)));
-    Spiral test = Spiral();
+    //Squares test = Squares(new RainbowPalette(), 1, 0);
+    Gfx test = Gfx(new Palette(COLOR(7,0,0)), GfxEnum::gfx_tear, Gfx::EGfxMode::gfxMode_plainWithContour, Gfx::EYmove::falling, true);
     
     int framesPerSecond = 12;
     bool framesPerSecondeChanged = false;

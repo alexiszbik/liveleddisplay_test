@@ -149,7 +149,7 @@ void MainComponent::resized()
     displayToggle.setBounds(speed.getRight(), 0, 100, HEADER_SIZE);
 }
 
-void MainComponent::sliderValueChanged (Slider* slider) {
+void MainComponent::sliderValueChanged (juce::Slider* slider) {
     float value = slider->getValue();
     int newframesPerSecond = (round(value * 39) + 1);
     if (framesPerSecond != newframesPerSecond) {

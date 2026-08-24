@@ -31,8 +31,8 @@
       <FILE id="CgSHOr" name="Intro.h" compile="0" resource="0" file="liveleddisplay/Intro.h"/>
       <FILE id="CvyfzZ" name="RectangleGroup.h" compile="0" resource="0"
             file="liveleddisplay/RectangleGroup.h"/>
+      <FILE id="OTZEeS" name="Squares.h" compile="0" resource="0" file="liveleddisplay/Squares.h"/>
       <FILE id="rzyIpg" name="Scene.h" compile="0" resource="0" file="liveleddisplay/Scene.h"/>
-      <FILE id="ZFWc66" name="NightSky.h" compile="0" resource="0" file="liveleddisplay/NightSky.h"/>
       <FILE id="xOiZTk" name="Fire.h" compile="0" resource="0" file="liveleddisplay/Fire.h"/>
       <FILE id="cgjfjW" name="Lasers.h" compile="0" resource="0" file="liveleddisplay/Lasers.h"/>
       <FILE id="clpfXP" name="SquareDrops.h" compile="0" resource="0" file="liveleddisplay/SquareDrops.h"/>

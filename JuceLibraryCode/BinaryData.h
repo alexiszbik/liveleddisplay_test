@@ -12,13 +12,13 @@ namespace BinaryData
     const int            LICENSESize = 35149;
 
     extern const char*   liveleddisplay_ino;
-    const int            liveleddisplay_inoSize = 6619;
+    const int            liveleddisplay_inoSize = 7615;
 
     extern const char*   optimizing_flash_memory;
     const int            optimizing_flash_memorySize = 682;
 
     extern const char*   README_md;
-    const int            README_mdSize = 55;
+    const int            README_mdSize = 3125;
 
     // Number of elements in the namedResourceList and originalFileNames arrays.
     const int namedResourceListSize = 4;
